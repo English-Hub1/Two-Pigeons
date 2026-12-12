@@ -1,0 +1,6 @@
+{
+  "name": "Two Pigeons — First Edition",
+  "description": "Complete expanded manuscript (97,615 words across six parts and twenty-two chapters) and marketing cover for Two Pigeons by Walusimbi Leon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

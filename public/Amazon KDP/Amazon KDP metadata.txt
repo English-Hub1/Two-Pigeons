@@ -1,0 +1,193 @@
+================================================================================
+AMAZON KDP PUBLISHING METADATA — TWO PIGEONS (FIRST EDITION)
+================================================================================
+
+--------------------------------------------------------------------------------
+1. BOOK DETAILS (eBook & Paperback)
+--------------------------------------------------------------------------------
+Language:               English
+Book Title:             Two Pigeons
+Subtitle:               A Novel
+Series:                 Standalone (Not part of a series)
+Edition Number:         1 (First Edition)
+
+Primary Author:
+  Prefix:               (leave blank)
+  First Name:           Walusimbi
+  Middle Name:          (leave blank)
+  Last Name:            Leon
+  Suffix:               (leave blank)
+
+Contributors:           None
+
+Publisher / Imprint:    Walusimbi Leon (Independent Publication / SGSS)
+Publication Year:       2026
+Word Count:             97,615 words
+Structure:              6 Parts · 22 Chapters + Front & Back Matter
+
+--------------------------------------------------------------------------------
+2. BOOK DESCRIPTION (Paste directly into KDP Description Box — Plain Text)
+--------------------------------------------------------------------------------
+"Not all cages have bars."
+
+Before dawn every morning, Elena rides the 4:47 bus down Flamingo Road to clean twelve hundred rooms at the Meridian—moving through marble penthouses and crystal corridors built to make her invisible. Across the same glittering casino floor, Ruby balances a heavy cocktail tray through six years of late shifts, keeping a pair of faded pink ballet shoes tucked inside her closet and a shoebox of pigeon drawings hidden beneath her bed.
+
+Everything changes the afternoon Elena discovers a single cocktail napkin left beside an empty champagne bottle in the sixty-second-floor penthouse. Drawn in careful blue ink are two pigeons perched side by side on a wire—the only real things left in a city built on illusion.
+
+What begins with notes slipped silently through metal locker vents grows into noon lunches beside a humming vending machine, a walk to the Bellagio fountains at twilight, and the quiet risk of being seen inside a workplace determined to keep them apart. From an unexpected callback beneath a downtown theater marquee missing two letters to a fresh start at an eleven-room courtyard motel called the Paloma, Two Pigeons is an intimate, deeply human story about working-class resilience, family forgiveness, found community, and learning to stop passing through your own life.
+
+Complete First Edition featuring six parts, twenty-two chapters, a table of contents, a consolidated bibliography of Las Vegas cultural and historical background touchstones, and an author biography.
+
+--------------------------------------------------------------------------------
+3. BOOK DESCRIPTION (HTML-Formatted Option for KDP Description Box)
+--------------------------------------------------------------------------------
+<p><em>&ldquo;Not all cages have bars.&rdquo;</em></p>
+<p>Before dawn every morning, Elena rides the 4:47 bus down Flamingo Road to clean twelve hundred rooms at the Meridian&mdash;moving through marble penthouses and crystal corridors built to make her invisible. Across the same glittering casino floor, Ruby balances a heavy cocktail tray through six years of late shifts, keeping a pair of faded pink ballet shoes tucked inside her closet and a shoebox of pigeon drawings hidden beneath her bed.</p>
+<p>Everything changes the afternoon Elena discovers a single cocktail napkin left beside an empty champagne bottle in the sixty-second-floor penthouse. Drawn in careful blue ink are two pigeons perched side by side on a wire&mdash;the only real things left in a city built on illusion.</p>
+<p>What begins with notes slipped silently through metal locker vents grows into noon lunches beside a humming vending machine, a walk to the Bellagio fountains at twilight, and the quiet risk of being seen inside a workplace determined to keep them apart. From an unexpected callback beneath a downtown theater marquee missing two letters to a fresh start at an eleven-room courtyard motel called the Paloma, <strong>Two Pigeons</strong> is an intimate, deeply human story about working-class resilience, family forgiveness, found community, and learning to stop passing through your own life.</p>
+<p><b>First Edition Contents:</b> Six parts, twenty-two chapters, full copyright and non-affiliation notice, table of contents, consolidated bibliography, and author biography.</p>
+
+--------------------------------------------------------------------------------
+4. PUBLISHING RIGHTS & LICENSE
+--------------------------------------------------------------------------------
+Publishing Rights:      I own the copyright and I hold necessary publishing rights.
+Public Domain:          No (Original work of fiction)
+License:                Creative Commons Attribution-NoDerivatives 4.0 International
+                        License (CC BY-ND 4.0)
+                        https://creativecommons.org/licenses/by-nd/4.0/
+Copyright Line:         Copyright © 2026 Walusimbi Leon
+Disclaimer Statement:   This is an independent work of fiction. It is not affiliated
+                        with, authorized, sponsored, or endorsed by any of the
+                        characters, individuals, hotels, casinos, landmarks,
+                        organizations, or venues that might be mentioned in the book.
+
+--------------------------------------------------------------------------------
+5. PRIMARY AUDIENCE & CONTENT DECLARATIONS
+--------------------------------------------------------------------------------
+Sexually Explicit Images or Title:  No
+Reading Age (Optional):             18+ (Adult Contemporary / Literary Fiction)
+Primary Marketplace:                Amazon.com
+AI-Generated Content Disclosure:    Select accurately during KDP upload per Amazon
+                                    KDP Content Guidelines.
+
+--------------------------------------------------------------------------------
+6. AMAZON KDP CATEGORIES (Choose up to 3)
+--------------------------------------------------------------------------------
+Primary Category:       Fiction > Literary > General
+Secondary Category:     Fiction > LGBTQ+ > Lesbian
+Tertiary Category:      Fiction > Women > Contemporary Life
+(Alternative Options:   Fiction > Romance > LGBTQ+ > Lesbian
+                        Fiction > City Life
+                        Fiction > Small Town & Rural / Regional — Nevada)
+
+--------------------------------------------------------------------------------
+7. BACKEND KEYWORDS (7 Slots — up to 50 characters each)
+--------------------------------------------------------------------------------
+Keyword 1:              las vegas literary fiction novel
+Keyword 2:              sapphic slow burn contemporary romance
+Keyword 3:              working class hotel service workers story
+Keyword 4:              found family quiet love story
+Keyword 5:              hidden notes second chance dreams
+Keyword 6:              female dancer audition redemption fiction
+Keyword 7:              independent contemporary women fiction
+
+--------------------------------------------------------------------------------
+8. KINDLE eBOOK UPLOAD SPECIFICATIONS
+--------------------------------------------------------------------------------
+Folder:                 Amazon KDP/eBook/
+Manuscript File:        Two Pigeons.epub
+                        (Valid EPUB 3.0 with EPUB 2 NCX compatibility; Marketing
+                        cover embedded inside the EPUB file as cover-image and
+                        opening cover page.)
+Marketing Cover File:   Marketing cover.jpg
+                        (896 x 1200 px, 3:4 portrait JPG, includes title
+                        "TWO PIGEONS" and author name "WALUSIMBI LEON".)
+DRM:                    Optional — set to "No" to remain consistent with the
+                        CC BY-ND 4.0 open redistribution license.
+KDP Select:             Optional (Note: KDP Select requires 90-day digital
+                        exclusivity; do NOT enroll if distributing the eBook
+                        freely on GitHub or other platforms.)
+
+--------------------------------------------------------------------------------
+9. PAPERBACK UPLOAD SPECIFICATIONS (EXACT PRINT MEASUREMENTS)
+--------------------------------------------------------------------------------
+Folder:                 Amazon KDP/paperback/
+Interior Manuscript:    Two Pigeons.pdf
+                        - Marketing cover excluded from interior (per KDP rules)
+                        - Starts with Half-Title, Title Page, Copyright Page,
+                          Epigraph, and Table of Contents with verified page numbers
+                        - Confirmed Total Page Count: 300 pages
+                          (Well below the Amazon KDP maximum of 828 pages)
+                        - Trim Size: 6 x 9 in (152.4 x 228.6 mm / 432 x 648 pt)
+                        - Bleed Settings: No Bleed (PDF Only)
+                        - Margins (Mirrored Odd/Even):
+                            * Inside (Gutter): 0.875 in (63 pt)
+                            * Outside:         0.625 in (45 pt)
+                            * Top:             0.780 in (56.16 pt)
+                            * Bottom:          0.780 in (56.16 pt)
+                        - Interior Ink & Paper Type:
+                            * Black & White interior with CREAM paper  <-- SELECT THIS
+                              (Spine width multiplier: 0.0025 in per page)
+                        - Paperback Cover Finish: Matte (recommended) or Glossy
+
+Full-Wrap Cover PDF:    Two Pigeons Full Wrap Cover.pdf
+                        - Exact Trim Match: 6 x 9 in, 300 pages, B&W Cream paper
+                        - Bleed: 0.125 in on all 4 outer edges
+                        - Exact Spine Width (Cream): 300 x 0.0025 = 0.7500 in (54 pt)
+                        - Exact Full-Wrap Width:     0.125 + 6.0 + 0.75 + 6.0 + 0.125
+                                                   = 13.0000 in (936 pt / 3900 px @ 300 DPI)
+                        - Exact Full-Wrap Height:    0.125 + 9.0 + 0.125
+                                                   = 9.2500 in (666 pt / 2775 px @ 300 DPI)
+                        - Spine Text Orientation:    Top-to-bottom (US / KDP standard)
+                                                     "TWO PIGEONS" & "WALUSIMBI LEON"
+                        - Back Cover Barcode Area:   Bottom-right space intentionally
+                                                     left completely blank (no text, box,
+                                                     or graphics) for Amazon KDP ISBN barcode.
+                        - Note on White Paper:       If you ever switch to White paper
+                                                     (0.002252 in/page), spine width would
+                                                     be 0.6756 in (12.9256 x 9.25 in total).
+                                                     Use CREAM paper in KDP settings to match
+                                                     this 13.00 x 9.25 in cover PDF exactly.
+
+Individual Cover JPGs (300 DPI trimmed reference panels):
+                        - front.jpg   (6.00 x 9.00 in / 1800 x 2700 px @ 300 DPI)
+                        - spine.jpg   (0.75 x 9.00 in /  225 x 2700 px @ 300 DPI)
+                        - back.jpg    (6.00 x 9.00 in / 1800 x 2700 px @ 300 DPI)
+                        (All three panels include title "TWO PIGEONS" and author name
+                        "WALUSIMBI LEON"; back.jpg leaves the bottom-right empty for
+                        Amazon's automatic barcode.)
+
+ISBN:                   Use Amazon KDP's free paperback ISBN (leave "My cover already
+                        has a barcode" UNCHECKED so Amazon places the ISBN barcode in
+                        the blank bottom-right space of the back cover).
+
+--------------------------------------------------------------------------------
+10. AUTHOR CENTRAL BIOGRAPHY & LINKS
+--------------------------------------------------------------------------------
+Walusimbi Leon is a software developer, self-publishing author, and the founder
+of SGSS. SGSS began as a self-help initiative for spiritual growth and has grown
+into a parent brand for Discord games, web and mobile apps, and entertainment
+media, including books, audiobooks, and songs.
+
+Walusimbi builds software that delivers engaging digital experiences to people
+around the world. He has self-published more than 10 books across multiple
+genres, including public domain works available for free reading and PDF
+download alongside his Amazon Kindle releases. He has also built and deployed
+more than 10 open-source web and mobile apps and games on GitHub.
+
+Walusimbi Leon
+Author · Developer · Founder, SGSS
+
+Amazon Author Page:     https://amazon.com/author/walusimbileon
+GitHub:                 https://github.com/Walusimbi-Leon
+LinkedIn:               https://linkedin.com/in/walusimbileon
+Discord Community:      https://discord.gg/sRdgEJmDwp
+
+--------------------------------------------------------------------------------
+11. SUGGESTED PRICING (Adjust as desired in KDP)
+--------------------------------------------------------------------------------
+Kindle eBook:           $2.99 - $4.99 USD (70% royalty bracket on Amazon.com)
+Paperback (300 pp):     $12.99 - $14.99 USD (covers KDP printing cost + healthy royalty)
+Territories:            All territories (worldwide rights)
+
+================================================================================
